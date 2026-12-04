@@ -15,7 +15,7 @@ Python · SQL · pandas · scikit-learn · Jupyter · SQLite · Git
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 November 2026 - To: 02 December 2026
+From: 27 November 2026 - To: 04 December 2026
 
 No activity tracked
 ```
